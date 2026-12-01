@@ -12,6 +12,7 @@ This is an overview about different hands-on labs around WebSphere Liberty using
 - **Liberty Getting Started - OCP Deployment**
     - Content: Tutorial about Liberty Deployment on Red Hat OpenShift
     - URL: https://github.com/LarsBesselmann/LibertyGettingStarted-2026-OCP-Lab
+    - Comment: There is also a tutorial about Liberty License tracking in Kubernetes via IBM License Service, see https://github.com/LarsBesselmann/LibertyGettingStarted-2026-OCP-Lab/blob/main/ILS_README.md
 
 - **Liberty Getting Started - MoRE**
     - Content: Tutorial about Liberty Deployment within a WAS Traditional Cell using IBM  Modernized Runtime Extension for Java
